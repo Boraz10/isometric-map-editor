@@ -1,4 +1,4 @@
-# Isometric Map Creator
+# Isometric Map Editor
 ### By Boraz10
 
 ![Isometric Map Creator](screenshots/editor1.png "Isometric Map Creator")
