@@ -3,7 +3,7 @@
 
 ![Isometric Map Creator](screenshots/editor1.png "Isometric Map Creator")
 
-## demo
+# Demo
 https://youtu.be/PcNRdz2kUnE
 
 ## Description
